@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/inverter-network-basins. This repository is kept as a read-only archive.
+
 # Explicit basins of attraction for lossy networks of grid-forming inverters
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
